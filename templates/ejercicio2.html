@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulario de Nombres</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}" />
+  </head>
+  <body>
+    <div class="container">
+      <form method="post">
+        <p>Nombre 1</p>
+        <input
+          type="text"
+          name="nombre1"
+          placeholder="Nombre 1"
+          required
+        /><br />
+        <p>Nombre 2</p>
+        <input
+          type="text"
+          name="nombre2"
+          placeholder="Nombre 2"
+          required
+        /><br />
+        <p>Nombre 3</p>
+        <input
+          type="text"
+          name="nombre3"
+          placeholder="Nombre 3"
+          required
+        /><br />
+
+        <button type="submit">Enviar</button>
+
+        <p>El nombre con mayor cantidad de caracteres es: {{ nombre }}</p>
+        <p>El nombre tiene: {{ cantidad }}</p>
+      </form>
+    </div>
+  </body>
+</html>
