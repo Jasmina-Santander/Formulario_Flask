@@ -18,7 +18,7 @@ def ejercicio1():
         asistencia = int(request.form['asistencia'])
 
         promedio = (n1 + n2 + n3) / 3
-        if promedio >= 10 and asistencia >= 75:
+        if promedio >= 40 and asistencia >= 75:
              estado = "Aprobado"
         else:
              estado = "Reprobado"
@@ -32,9 +32,12 @@ def ejercicio1():
 
 @app.route('/ejercicio2', methods=['GET', 'POST'])
 def ejercicio2():
+    nombre_largo = ""
+    cantidad = ""
+
     if request.method == 'POST':
-        nombre1 = request.form.get('nombre1'),
-        nombre2 = request.form.get('nombre2'),
+        nombre1 = request.form.get('nombre1')
+        nombre2 = request.form.get('nombre2')
         nombre3 = request.form.get('nombre3')
 
         nombres = [nombre1, nombre2, nombre3]
